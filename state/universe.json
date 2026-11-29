@@ -1,81 +1,75 @@
 {
- "updated": "2026-11-28T23:46:05+00:00",
+ "updated": "2026-11-29T12:01:06+00:00",
  "v": 2,
- "updated_ts": 1795909565.8419924,
+ "updated_ts": 1795953666.6474347,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 1193878110589,
-   "qvol": 566619918.4810001
+   "mcap": 1187221715451,
+   "qvol": 640360877.252651
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 201325881416,
-   "qvol": 306834412.561796
-  },
-  {
-   "base": "WLFI",
-   "name": "World Liberty Financial",
-   "mcap": 541681771,
-   "qvol": 156053693.3572
+   "mcap": 199950780660,
+   "qvol": 276115532.780027
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 41825430982,
-   "qvol": 87465185.09166
+   "mcap": 41709269086,
+   "qvol": 101886903.21184
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 12280110680,
-   "qvol": 71981360.43994
+   "mcap": 12202109914,
+   "qvol": 80047896.39319
   },
   {
-   "base": "U",
-   "name": "United Stables",
-   "mcap": 1605413812,
-   "qvol": 49849802.5138
+   "base": "WLFI",
+   "name": "World Liberty Financial",
+   "mcap": 529116746,
+   "qvol": 47660221.31817
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 59653820994,
-   "qvol": 43014608.28927
+   "mcap": 58788407203,
+   "qvol": 44993724.76287
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 72561958686,
-   "qvol": 39766408.90389
+   "mcap": 71917086377,
+   "qvol": 41272981.92231
   },
   {
    "base": "NEAR",
    "name": "NEAR Protocol",
-   "mcap": 3886760168,
-   "qvol": 23558137.3107
+   "mcap": 3819377092,
+   "qvol": 25600908.9553
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 14926491217,
-   "qvol": 22418447.2321
+   "mcap": 14894630657,
+   "qvol": 21342742.56288
   },
   {
-   "base": "TRUMP",
-   "name": "Official Trump",
-   "mcap": 223067643,
-   "qvol": 19964060.407632
+   "base": "U",
+   "name": "United Stables",
+   "mcap": 1605756028,
+   "qvol": 19881323.6933
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 28467057752,
-   "qvol": 17090243.44
+   "mcap": 28289212271,
+   "qvol": 19391070.77989
   }
  ]
 }
