@@ -1,111 +1,87 @@
 {
- "updated": "2026-12-02T13:16:06+00:00",
+ "updated": "2026-12-03T01:31:06+00:00",
  "v": 2,
- "updated_ts": 1796217366.3621266,
+ "updated_ts": 1796261466.6935208,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 1203613795920,
-   "qvol": 1180254795.3039527
+   "mcap": 1193211319578,
+   "qvol": 1145425354.2281225
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 205387998652,
-   "qvol": 462195539.006168
-  },
-  {
-   "base": "ZEC",
-   "name": "Zcash",
-   "mcap": 13715788350,
-   "qvol": 136883854.98177
+   "mcap": 203037173152,
+   "qvol": 429629268.909107
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 42750988017,
-   "qvol": 131781616.69145
+   "mcap": 42121370327,
+   "qvol": 147528503.12336
   },
   {
-   "base": "BNB",
-   "name": "BNB",
-   "mcap": 73992591566,
-   "qvol": 81413836.59875
+   "base": "ZEC",
+   "name": "Zcash",
+   "mcap": 13186893077,
+   "qvol": 97019847.36464
   },
   {
    "base": "NEAR",
    "name": "NEAR Protocol",
-   "mcap": 4079500516,
-   "qvol": 68265458.2108
-  },
-  {
-   "base": "TRUMP",
-   "name": "Official Trump",
-   "mcap": 232594052,
-   "qvol": 60215033.605432
+   "mcap": 4134462288,
+   "qvol": 89950058.8066
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 59518438021,
-   "qvol": 54572271.29472
+   "mcap": 59058721854,
+   "qvol": 56993869.49231
+  },
+  {
+   "base": "BNB",
+   "name": "BNB",
+   "mcap": 73793584848,
+   "qvol": 52207685.52078
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 15825229130,
-   "qvol": 35147459.06924
-  },
-  {
-   "base": "WLFI",
-   "name": "World Liberty Financial",
-   "mcap": 348768794,
-   "qvol": 32480655.63134
+   "mcap": 15194746915,
+   "qvol": 27673932.44082
   },
   {
    "base": "PEPE",
    "name": "Pepe",
-   "mcap": 1451871299,
-   "qvol": 29786522.55039652
+   "mcap": 1418555887,
+   "qvol": 25060927.20112765
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 27864018396,
-   "qvol": 25247984.28842
+   "mcap": 27684947433,
+   "qvol": 20830831.01387
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 9273572470,
-   "qvol": 20851143.40305
-  },
-  {
-   "base": "LINK",
-   "name": "Chainlink",
-   "mcap": 6871688925,
-   "qvol": 18675894.36707
-  },
-  {
-   "base": "U",
-   "name": "United Stables",
-   "mcap": 1606091148,
-   "qvol": 18146615.4569
+   "mcap": 9093251189,
+   "qvol": 19716744.19241
   },
   {
    "base": "UNI",
    "name": "Uniswap",
-   "mcap": 2974187510,
-   "qvol": 18074531.185
+   "mcap": 2911882885,
+   "qvol": 16693069.46534
   },
   {
-   "base": "ENA",
-   "name": "Ethena",
-   "mcap": 1427297044,
-   "qvol": 15504045.097819
+   "base": "U",
+   "name": "United Stables",
+   "mcap": 1606175600,
+   "qvol": 16668270.5893
   }
  ]
 }
