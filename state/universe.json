@@ -1,153 +1,141 @@
 {
- "updated": "2026-12-06T15:01:06+00:00",
+ "updated": "2026-12-07T03:16:06+00:00",
  "v": 2,
- "updated_ts": 1796569266.4199073,
+ "updated_ts": 1796613366.4138682,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 923980276429,
-   "qvol": 2509106891.6623716
+   "mcap": 944454392596,
+   "qvol": 2078856831.4120028
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 174111250036,
-   "qvol": 1295438713.370783
+   "mcap": 179000498696,
+   "qvol": 938198713.310598
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 36182794834,
-   "qvol": 389606681.69931
+   "mcap": 36487962613,
+   "qvol": 327314661.75805
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 14095501495,
-   "qvol": 213111759.14131
+   "mcap": 13672403001,
+   "qvol": 182487952.01763
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 48908382565,
-   "qvol": 175613285.67277
+   "mcap": 49356822105,
+   "qvol": 157885945.37815
   },
   {
    "base": "STRK",
    "name": "Starknet",
-   "mcap": 523938027,
-   "qvol": 128244603.0881026
+   "mcap": 420709436,
+   "qvol": 105011506.5221189
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 59550808585,
-   "qvol": 115578695.12572
-  },
-  {
-   "base": "NEAR",
-   "name": "NEAR Protocol",
-   "mcap": 3863735486,
-   "qvol": 98048711.0782
+   "mcap": 60534833384,
+   "qvol": 99262000.0038
   },
   {
    "base": "PEPE",
    "name": "Pepe",
-   "mcap": 1477890147,
-   "qvol": 94961623.29386619
+   "mcap": 1489867801,
+   "qvol": 96048852.84720077
+  },
+  {
+   "base": "NEAR",
+   "name": "NEAR Protocol",
+   "mcap": 3695633810,
+   "qvol": 70223343.0018
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 14787956605,
-   "qvol": 57794382.34321
+   "mcap": 14668547912,
+   "qvol": 45618235.86551
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 7573153140,
-   "qvol": 52753487.17967
-  },
-  {
-   "base": "ALGO",
-   "name": "Algorand",
-   "mcap": 1160412627,
-   "qvol": 44750253.6649
+   "mcap": 7778351488,
+   "qvol": 44105001.33819
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 24892738662,
-   "qvol": 39629988.34799
+   "mcap": 25064525570,
+   "qvol": 31891471.61808
   },
   {
    "base": "SUI",
    "name": "Sui",
-   "mcap": 2458721540,
-   "qvol": 36848316.00023
+   "mcap": 2458029329,
+   "qvol": 27745072.50405
+  },
+  {
+   "base": "ALGO",
+   "name": "Algorand",
+   "mcap": 1118356315,
+   "qvol": 26499469.0183
   },
   {
    "base": "UNI",
    "name": "Uniswap",
-   "mcap": 2436482291,
-   "qvol": 33780282.12807
-  },
-  {
-   "base": "HBAR",
-   "name": "Hedera",
-   "mcap": 2223405527,
-   "qvol": 27316618.65749
-  },
-  {
-   "base": "ADA",
-   "name": "Cardano",
-   "mcap": 4744807453,
-   "qvol": 25821091.5657
+   "mcap": 2466214111,
+   "qvol": 25877944.79825
   },
   {
    "base": "LTC",
    "name": "Litecoin",
-   "mcap": 2583182443,
-   "qvol": 25732441.43621
+   "mcap": 2752558941,
+   "qvol": 24196617.25075
+  },
+  {
+   "base": "HBAR",
+   "name": "Hedera",
+   "mcap": 2217692686,
+   "qvol": 22755106.68071
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1607919768,
-   "qvol": 24866563.8182
-  },
-  {
-   "base": "ENA",
-   "name": "Ethena",
-   "mcap": 1266125675,
-   "qvol": 24419831.121644
+   "mcap": 1608488424,
+   "qvol": 20104057.5747
   },
   {
    "base": "LINK",
    "name": "Chainlink",
-   "mcap": 5769505701,
-   "qvol": 24242047.66955
+   "mcap": 5833243690,
+   "qvol": 17409735.78984
   },
   {
    "base": "TAO",
    "name": "Bittensor",
-   "mcap": 1804226401,
-   "qvol": 19852904.94125
+   "mcap": 1820279795,
+   "qvol": 16808284.65319
   },
   {
-   "base": "XLM",
-   "name": "Stellar",
-   "mcap": 4240687707,
-   "qvol": 17723939.7044
+   "base": "ADA",
+   "name": "Cardano",
+   "mcap": 4853543525,
+   "qvol": 16270206.08971
   },
   {
-   "base": "XPL",
-   "name": "Plasma",
-   "mcap": 128818239,
-   "qvol": 15788228.562633
+   "base": "ENA",
+   "name": "Ethena",
+   "mcap": 1249204830,
+   "qvol": 15263749.78843
   }
  ]
 }
