@@ -1,105 +1,105 @@
 {
- "updated": "2026-12-11T17:16:06+00:00",
+ "updated": "2026-12-12T05:31:05+00:00",
  "v": 2,
- "updated_ts": 1797009366.7354648,
+ "updated_ts": 1797053465.785199,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 943557759923,
-   "qvol": 1398521266.828628
+   "mcap": 956811687670,
+   "qvol": 1249790647.4620433
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 176826722134,
-   "qvol": 416016370.408187
+   "mcap": 178416725333,
+   "qvol": 346867956.188293
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 33833718289,
-   "qvol": 191088539.19405
+   "mcap": 34482546197,
+   "qvol": 254684653.34999
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 12046228642,
-   "qvol": 127585674.49737
+   "mcap": 12651764308,
+   "qvol": 147163294.38794
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 48957678059,
-   "qvol": 81690490.10912
-  },
-  {
-   "base": "BNB",
-   "name": "BNB",
-   "mcap": 58403451191,
-   "qvol": 57494970.88372
+   "mcap": 49901366749,
+   "qvol": 88732873.38249
   },
   {
    "base": "PREDICT",
    "name": "Predict.fun",
-   "mcap": 134546331,
-   "qvol": 45111691.10403
+   "mcap": 129961601,
+   "qvol": 58632941.14832
+  },
+  {
+   "base": "BNB",
+   "name": "BNB",
+   "mcap": 58919857793,
+   "qvol": 52192807.10011
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 13962804220,
-   "qvol": 42979319.71108
-  },
-  {
-   "base": "NEAR",
-   "name": "NEAR Protocol",
-   "mcap": 3344213930,
-   "qvol": 38120673.6772
+   "mcap": 14260800671,
+   "qvol": 50521418.35561
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 25551472731,
-   "qvol": 35720143.73186
+   "mcap": 25560303763,
+   "qvol": 37377691.38354
+  },
+  {
+   "base": "NEAR",
+   "name": "NEAR Protocol",
+   "mcap": 3389628994,
+   "qvol": 33334193.7448
   },
   {
    "base": "LTC",
    "name": "Litecoin",
-   "mcap": 3075899863,
-   "qvol": 29895233.29671
-  },
-  {
-   "base": "U",
-   "name": "United Stables",
-   "mcap": 1678566672,
-   "qvol": 27252819.7635
+   "mcap": 2996375707,
+   "qvol": 29322972.79927
   },
   {
    "base": "PEPE",
    "name": "Pepe",
-   "mcap": 1508172474,
-   "qvol": 25189498.19701581
+   "mcap": 1548820150,
+   "qvol": 22589171.3699335
   },
   {
-   "base": "STRK",
-   "name": "Starknet",
-   "mcap": 315618139,
-   "qvol": 24828878.5676846
+   "base": "ENA",
+   "name": "Ethena",
+   "mcap": 1373971331,
+   "qvol": 22426778.719512
+  },
+  {
+   "base": "U",
+   "name": "United Stables",
+   "mcap": 1678749655,
+   "qvol": 21792075.7199
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 7365340157,
-   "qvol": 21866377.75214
+   "mcap": 7522661662,
+   "qvol": 20740294.81832
   },
   {
-   "base": "ALGO",
-   "name": "Algorand",
-   "mcap": 920811874,
-   "qvol": 15984829.417
+   "base": "XLM",
+   "name": "Stellar",
+   "mcap": 4398544930,
+   "qvol": 15300365.5943
   }
  ]
 }
