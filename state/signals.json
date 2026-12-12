@@ -94,9 +94,6 @@
  "last_daily": "2026-12-12",
  "macro_bias": 0,
  "event_alerts": {
-  "2026-12-04T16:30:00+03:00|USD|Average Hourly Earnings m/m": "2026-12-04T13:01:01.612514+00:00",
-  "2026-12-04T16:30:00+03:00|USD|Non-Farm Employment Change": "2026-12-04T13:01:01.612514+00:00",
-  "2026-12-04T16:30:00+03:00|USD|Unemployment Rate": "2026-12-04T13:01:01.612514+00:00",
   "2026-12-07T16:30:00+03:00|EUR|ECB President-Designate Hernandez de Cos Speaks": "2026-12-07T13:01:01.215522+00:00",
   "2026-12-09T22:00:00+03:00|USD|Federal Funds Rate": "2026-12-09T18:31:01.132217+00:00",
   "2026-12-09T22:00:00+03:00|USD|FOMC Economic Projections": "2026-12-09T18:31:01.132217+00:00",
