@@ -1,87 +1,87 @@
 {
- "updated": "2026-12-13T06:01:06+00:00",
+ "updated": "2026-12-13T18:01:35+00:00",
  "v": 2,
- "updated_ts": 1797141666.3802633,
+ "updated_ts": 1797184895.7508712,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 974463543537,
-   "qvol": 686022365.2075726
+   "mcap": 963911934135,
+   "qvol": 776662586.4800962
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 181904086079,
-   "qvol": 226594651.447299
+   "mcap": 180532268082,
+   "qvol": 313852707.302162
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 34515941375,
-   "qvol": 126280786.11495
+   "mcap": 34336637802,
+   "qvol": 123240589.72539
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 12494251732,
-   "qvol": 58447286.34811
-  },
-  {
-   "base": "XRP",
-   "name": "XRP",
-   "mcap": 50421325036,
-   "qvol": 45955365.9311
+   "mcap": 12459107785,
+   "qvol": 55037194.94625
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 14615380625,
-   "qvol": 37982299.75129
+   "mcap": 14589707348,
+   "qvol": 46248698.82873
   },
   {
-   "base": "U",
-   "name": "United Stables",
-   "mcap": 1692655706,
-   "qvol": 32831366.6598
+   "base": "XRP",
+   "name": "XRP",
+   "mcap": 50217778450,
+   "qvol": 40714874.8649
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 59942459297,
-   "qvol": 28867015.81642
+   "mcap": 59218601420,
+   "qvol": 29165202.26893
   },
   {
    "base": "NEAR",
    "name": "NEAR Protocol",
-   "mcap": 3328709445,
-   "qvol": 25938194.8968
+   "mcap": 3305737940,
+   "qvol": 24344729.4631
+  },
+  {
+   "base": "UNI",
+   "name": "Uniswap",
+   "mcap": 2401220790,
+   "qvol": 20172888.24326
+  },
+  {
+   "base": "DOGE",
+   "name": "Dogecoin",
+   "mcap": 7543545891,
+   "qvol": 19571856.84694
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 26126802594,
-   "qvol": 19477176.91661
-  },
-  {
-   "base": "LTC",
-   "name": "Litecoin",
-   "mcap": 3130652826,
-   "qvol": 18655206.48557
+   "mcap": 26263654083,
+   "qvol": 19435924.49226
   },
   {
    "base": "PEPE",
    "name": "Pepe",
-   "mcap": 1524384147,
-   "qvol": 15949390.8333604
+   "mcap": 1533656956,
+   "qvol": 18634687.32903477
   },
   {
    "base": "ENA",
    "name": "Ethena",
-   "mcap": 1358042100,
-   "qvol": 15347663.052232
+   "mcap": 1353123298,
+   "qvol": 15742330.825687
   }
  ]
 }
