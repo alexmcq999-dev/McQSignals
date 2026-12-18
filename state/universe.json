@@ -1,117 +1,117 @@
 {
- "updated": "2026-12-17T20:01:06+00:00",
+ "updated": "2026-12-18T08:01:37+00:00",
  "v": 2,
- "updated_ts": 1797537666.3601086,
+ "updated_ts": 1797580897.2128823,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 922763433295,
-   "qvol": 1293621069.5673497
+   "mcap": 900735763244,
+   "qvol": 1298610080.8851166
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 181870159725,
-   "qvol": 632396698.546466
+   "mcap": 174758479305,
+   "qvol": 725827212.534627
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 34346350429,
-   "qvol": 149306094.57207
+   "mcap": 33099438427,
+   "qvol": 162148495.49599
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 49723088954,
-   "qvol": 94815069.48068
+   "mcap": 48404460780,
+   "qvol": 113732484.25894
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 11518202275,
-   "qvol": 94387623.57934
+   "mcap": 11037870179,
+   "qvol": 71298902.28678
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 58404860081,
-   "qvol": 61552792.48545
+   "mcap": 56761367895,
+   "qvol": 57597137.42444
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 15430978535,
-   "qvol": 53067565.68019
-  },
-  {
-   "base": "PEPE",
-   "name": "Pepe",
-   "mcap": 1645635109,
-   "qvol": 48194932.31570842
-  },
-  {
-   "base": "ENA",
-   "name": "Ethena",
-   "mcap": 1606321407,
-   "qvol": 42322421.395126
-  },
-  {
-   "base": "NEAR",
-   "name": "NEAR Protocol",
-   "mcap": 3060076070,
-   "qvol": 38055988.882
-  },
-  {
-   "base": "WLD",
-   "name": "Worldcoin",
-   "mcap": 870507262,
-   "qvol": 29287255.13051
+   "mcap": 14861774158,
+   "qvol": 53034010.94922
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1751791262,
-   "qvol": 28576566.1071
+   "mcap": 1762494710,
+   "qvol": 48109295.41003
+  },
+  {
+   "base": "ENA",
+   "name": "Ethena",
+   "mcap": 1571615311,
+   "qvol": 44968251.379528
+  },
+  {
+   "base": "PEPE",
+   "name": "Pepe",
+   "mcap": 1585238642,
+   "qvol": 36168703.62642692
+  },
+  {
+   "base": "WLD",
+   "name": "Worldcoin",
+   "mcap": 858723026,
+   "qvol": 35151337.9964
+  },
+  {
+   "base": "NEAR",
+   "name": "NEAR Protocol",
+   "mcap": 2978527358,
+   "qvol": 32770272.1362
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 7433519775,
-   "qvol": 26059983.84611
+   "mcap": 7213058602,
+   "qvol": 30894593.39768
   },
   {
    "base": "TRX",
    "name": "TRON",
-   "mcap": 26686374034,
-   "qvol": 25717567.89735
-  },
-  {
-   "base": "ADA",
-   "name": "Cardano",
-   "mcap": 4891189468,
-   "qvol": 20727824.01032
+   "mcap": 26647392546,
+   "qvol": 25763515.59015
   },
   {
    "base": "STRK",
    "name": "Starknet",
-   "mcap": 345420230,
-   "qvol": 20695406.8804345
+   "mcap": 337414786,
+   "qvol": 21658445.1919707
   },
   {
    "base": "LTC",
    "name": "Litecoin",
-   "mcap": 3242639170,
-   "qvol": 20038607.55882
+   "mcap": 3161203967,
+   "qvol": 19225599.42673
+  },
+  {
+   "base": "ADA",
+   "name": "Cardano",
+   "mcap": 4779606988,
+   "qvol": 18466252.64009
   },
   {
    "base": "SUI",
    "name": "Sui",
-   "mcap": 2397550382,
-   "qvol": 16044859.93575
+   "mcap": 2343830525,
+   "qvol": 17119328.33567
   }
  ]
 }
