@@ -1,87 +1,81 @@
 {
- "updated": "2026-12-25T23:31:06+00:00",
+ "updated": "2026-12-26T11:46:05+00:00",
  "v": 2,
- "updated_ts": 1798241466.3144336,
+ "updated_ts": 1798285565.8391988,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 1003154230546,
-   "qvol": 1201177920.0383484
+   "mcap": 990555016662,
+   "qvol": 940022079.6211385
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 194234988020,
-   "qvol": 517713575.22653
+   "mcap": 192284470993,
+   "qvol": 439267219.034145
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 36604515131,
-   "qvol": 160900448.30412
+   "mcap": 35736335449,
+   "qvol": 144514161.86176
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 13892372965,
-   "qvol": 123610533.9819
+   "mcap": 13773852699,
+   "qvol": 88830379.3038
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 52134146889,
-   "qvol": 76022357.66982
+   "mcap": 51212877271,
+   "qvol": 64527000.48424
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 61450049073,
-   "qvol": 40512679.91358
-  },
-  {
-   "base": "U",
-   "name": "United Stables",
-   "mcap": 1826597521,
-   "qvol": 35152827.52084
-  },
-  {
-   "base": "HYPE",
-   "name": "Hyperliquid",
-   "mcap": 16479272471,
-   "qvol": 31026976.78266
+   "mcap": 61197215244,
+   "qvol": 33292347.5153
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 7900633885,
-   "qvol": 24283740.16531
+   "mcap": 7736318845,
+   "qvol": 22265603.3128
   },
   {
-   "base": "STRK",
-   "name": "Starknet",
-   "mcap": 506816434,
-   "qvol": 22609044.0270324
-  },
-  {
-   "base": "ENA",
-   "name": "Ethena",
-   "mcap": 1765784106,
-   "qvol": 22267889.594464
+   "base": "U",
+   "name": "United Stables",
+   "mcap": 1828019219,
+   "qvol": 19810386.95463
   },
   {
    "base": "NEAR",
    "name": "NEAR Protocol",
-   "mcap": 2964788505,
-   "qvol": 19479129.6049
+   "mcap": 2934169062,
+   "qvol": 18909492.3539
   },
   {
-   "base": "PEPE",
-   "name": "Pepe",
-   "mcap": 1654876849,
-   "qvol": 15729152.66781255
+   "base": "HYPE",
+   "name": "Hyperliquid",
+   "mcap": 16278010457,
+   "qvol": 17711838.73882
+  },
+  {
+   "base": "STRK",
+   "name": "Starknet",
+   "mcap": 485691537,
+   "qvol": 17291358.8360716
+  },
+  {
+   "base": "ENA",
+   "name": "Ethena",
+   "mcap": 1738045230,
+   "qvol": 16429831.087023
   }
  ]
 }
