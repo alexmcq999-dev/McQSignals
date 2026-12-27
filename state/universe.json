@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-27T00:01:06+00:00",
+ "updated": "2026-12-27T12:16:07+00:00",
  "v": 2,
- "updated_ts": 1798329666.2480009,
+ "updated_ts": 1798373767.060965,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 991606659548,
-   "qvol": 738594586.9986702
+   "mcap": 1004065411151,
+   "qvol": 504531681.215554
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 192966632427,
-   "qvol": 318931596.38314
+   "mcap": 195376041250,
+   "qvol": 217445014.958115
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 35741433371,
-   "qvol": 98228472.93531
+   "mcap": 36081637773,
+   "qvol": 61722871.94887
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 13747425803,
-   "qvol": 51504378.5987
+   "mcap": 13805800211,
+   "qvol": 43727950.3071
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 51255011775,
-   "qvol": 44042683.51782
-  },
-  {
-   "base": "BNB",
-   "name": "BNB",
-   "mcap": 61343468271,
-   "qvol": 24053034.2925
+   "mcap": 51461243192,
+   "qvol": 27657884.2757
   },
   {
    "base": "TAO",
    "name": "Bittensor",
-   "mcap": 2175835294,
-   "qvol": 20923383.54854
+   "mcap": 2189590892,
+   "qvol": 20068586.97272
+  },
+  {
+   "base": "BNB",
+   "name": "BNB",
+   "mcap": 61796767594,
+   "qvol": 17795262.5061
+  },
+  {
+   "base": "STRK",
+   "name": "Starknet",
+   "mcap": 509619699,
+   "qvol": 17435553.4491872
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1828383671,
-   "qvol": 18814599.83865
-  },
-  {
-   "base": "NEAR",
-   "name": "NEAR Protocol",
-   "mcap": 2958766408,
-   "qvol": 17485390.3883
+   "mcap": 1832262911,
+   "qvol": 16304272.602
   }
  ]
 }
