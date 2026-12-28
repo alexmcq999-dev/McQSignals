@@ -1,63 +1,93 @@
 {
- "updated": "2026-12-27T12:16:07+00:00",
+ "updated": "2026-12-28T00:31:06+00:00",
  "v": 2,
- "updated_ts": 1798373767.060965,
+ "updated_ts": 1798417866.5628827,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 1004065411151,
-   "qvol": 504531681.215554
+   "mcap": 990498433637,
+   "qvol": 772683723.9025381
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 195376041250,
-   "qvol": 217445014.958115
+   "mcap": 193028146158,
+   "qvol": 314267410.732846
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 36081637773,
-   "qvol": 61722871.94887
+   "mcap": 35630203750,
+   "qvol": 96735033.65032
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 13805800211,
-   "qvol": 43727950.3071
+   "mcap": 13549695310,
+   "qvol": 80155035.7076
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 51461243192,
-   "qvol": 27657884.2757
-  },
-  {
-   "base": "TAO",
-   "name": "Bittensor",
-   "mcap": 2189590892,
-   "qvol": 20068586.97272
+   "mcap": 50294648579,
+   "qvol": 42105764.46331
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 61796767594,
-   "qvol": 17795262.5061
+   "mcap": 61130403802,
+   "qvol": 27176520.6122
   },
   {
    "base": "STRK",
    "name": "Starknet",
-   "mcap": 509619699,
-   "qvol": 17435553.4491872
+   "mcap": 465282575,
+   "qvol": 21800462.5977994
+  },
+  {
+   "base": "NEAR",
+   "name": "NEAR Protocol",
+   "mcap": 2893958934,
+   "qvol": 21620724.0059
+  },
+  {
+   "base": "ENA",
+   "name": "Ethena",
+   "mcap": 1705450498,
+   "qvol": 18049844.678108
+  },
+  {
+   "base": "UNI",
+   "name": "Uniswap",
+   "mcap": 2759875016,
+   "qvol": 17241727.87756
+  },
+  {
+   "base": "DOGE",
+   "name": "Dogecoin",
+   "mcap": 7565545388,
+   "qvol": 16410244.64963
+  },
+  {
+   "base": "PUMP",
+   "name": "Pump.fun",
+   "mcap": 1152679820,
+   "qvol": 16150730.989777
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1832262911,
-   "qvol": 16304272.602
+   "mcap": 1832678835,
+   "qvol": 15641867.23028
+  },
+  {
+   "base": "TAO",
+   "name": "Bittensor",
+   "mcap": 2143823338,
+   "qvol": 15551998.97884
   }
  ]
 }
