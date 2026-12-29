@@ -1,87 +1,87 @@
 {
- "updated": "2026-12-28T12:46:07+00:00",
+ "updated": "2026-12-29T01:01:06+00:00",
  "v": 2,
- "updated_ts": 1798461967.721817,
+ "updated_ts": 1798506066.4370925,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 972412597180,
-   "qvol": 974919099.2284018
+   "mcap": 984335748392,
+   "qvol": 1002247525.5336334
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 187848555784,
-   "qvol": 411576530.78665
+   "mcap": 191931331682,
+   "qvol": 403825254.553126
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 35089855993,
-   "qvol": 120208996.28687
+   "mcap": 35649195483,
+   "qvol": 109476290.83054
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 13375982634,
-   "qvol": 97395295.1327
+   "mcap": 13885901539,
+   "qvol": 97259817.0062
   },
   {
    "base": "XRP",
    "name": "XRP",
-   "mcap": 48835974942,
-   "qvol": 61542562.17706
-  },
-  {
-   "base": "NEAR",
-   "name": "NEAR Protocol",
-   "mcap": 2803258996,
-   "qvol": 34793682.8441
+   "mcap": 48979589434,
+   "qvol": 71547498.81254
   },
   {
    "base": "BNB",
    "name": "BNB",
-   "mcap": 60015369105,
-   "qvol": 32401318.5072
+   "mcap": 60634655322,
+   "qvol": 29798864.913
   },
   {
-   "base": "PUMP",
-   "name": "Pump.fun",
-   "mcap": 1083751068,
-   "qvol": 23786379.156828
+   "base": "NEAR",
+   "name": "NEAR Protocol",
+   "mcap": 2877536295,
+   "qvol": 28738351.6059
   },
   {
    "base": "ENA",
    "name": "Ethena",
-   "mcap": 1663622009,
-   "qvol": 23217584.083076
-  },
-  {
-   "base": "DOGE",
-   "name": "Dogecoin",
-   "mcap": 7392283854,
-   "qvol": 21750704.79231
+   "mcap": 1670687163,
+   "qvol": 21171098.501251
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1835253964,
-   "qvol": 20649706.8582
+   "mcap": 1835254390,
+   "qvol": 20708143.92765
+  },
+  {
+   "base": "PUMP",
+   "name": "Pump.fun",
+   "mcap": 1221510049,
+   "qvol": 19793484.552555
+  },
+  {
+   "base": "DOGE",
+   "name": "Dogecoin",
+   "mcap": 7420327889,
+   "qvol": 19709774.31274
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 16101380483,
-   "qvol": 18599075.45208
+   "mcap": 16235813966,
+   "qvol": 17462842.49868
   },
   {
-   "base": "UNI",
-   "name": "Uniswap",
-   "mcap": 2682248490,
-   "qvol": 15688864.34781
+   "base": "TRX",
+   "name": "TRON",
+   "mcap": 27049048088,
+   "qvol": 16114023.6498
   }
  ]
 }
