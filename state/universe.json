@@ -1,93 +1,105 @@
 {
- "updated": "2026-12-30T01:31:05+00:00",
+ "updated": "2026-12-30T13:46:05+00:00",
  "v": 2,
- "updated_ts": 1798594265.9104576,
+ "updated_ts": 1798638365.7863877,
  "provider": "Binance",
  "cap_source": "CoinGecko",
  "assets": [
   {
    "base": "BTC",
    "name": "Bitcoin",
-   "mcap": 968660227839,
-   "qvol": 836296563.4692926
+   "mcap": 978423693030,
+   "qvol": 903319468.2279383
   },
   {
    "base": "ETH",
    "name": "Ethereum",
-   "mcap": 188494771891,
-   "qvol": 345601439.93114
+   "mcap": 192696410258,
+   "qvol": 410032937.130969
   },
   {
    "base": "ZEC",
    "name": "Zcash",
-   "mcap": 14942111150,
-   "qvol": 152865418.01841
+   "mcap": 16311861100,
+   "qvol": 241296246.19469
   },
   {
    "base": "SOL",
    "name": "Solana",
-   "mcap": 35527391496,
-   "qvol": 82812528.48294
-  },
-  {
-   "base": "XRP",
-   "name": "XRP",
-   "mcap": 47869567908,
-   "qvol": 60100607.86404
+   "mcap": 35967767416,
+   "qvol": 94737855.11943
   },
   {
    "base": "HYPE",
    "name": "Hyperliquid",
-   "mcap": 15286973900,
-   "qvol": 55933922.81096
+   "mcap": 15360371667,
+   "qvol": 81927675.0745
   },
   {
    "base": "NEAR",
    "name": "NEAR Protocol",
-   "mcap": 3073947932,
-   "qvol": 38444537.6882
+   "mcap": 3217150549,
+   "qvol": 67431701.6846
   },
   {
-   "base": "BNB",
-   "name": "BNB",
-   "mcap": 60060862208,
-   "qvol": 27036070.4615
+   "base": "XRP",
+   "name": "XRP",
+   "mcap": 48077804552,
+   "qvol": 53784539.16962
+  },
+  {
+   "base": "TAO",
+   "name": "Bittensor",
+   "mcap": 1842419084,
+   "qvol": 47636677.74236
   },
   {
    "base": "STRK",
    "name": "Starknet",
-   "mcap": 489815247,
-   "qvol": 26027143.4798154
+   "mcap": 559004692,
+   "qvol": 43518303.4628369
+  },
+  {
+   "base": "BNB",
+   "name": "BNB",
+   "mcap": 60447956892,
+   "qvol": 31758564.1513
   },
   {
    "base": "ENA",
    "name": "Ethena",
-   "mcap": 1593930104,
-   "qvol": 20741116.331658
+   "mcap": 1705618771,
+   "qvol": 26048700.936149
   },
   {
    "base": "DOGE",
    "name": "Dogecoin",
-   "mcap": 7280545674,
-   "qvol": 20178454.51528
-  },
-  {
-   "base": "UNI",
-   "name": "Uniswap",
-   "mcap": 2758233448,
-   "qvol": 19857523.01398
-  },
-  {
-   "base": "PUMP",
-   "name": "Pump.fun",
-   "mcap": 1185598081,
-   "qvol": 19158176.500596
+   "mcap": 7361881546,
+   "qvol": 19924277.02406
   },
   {
    "base": "U",
    "name": "United Stables",
-   "mcap": 1837083788,
-   "qvol": 15170655.81604
+   "mcap": 1839980221,
+   "qvol": 18489400.59265
+  },
+  {
+   "base": "WLD",
+   "name": "Worldcoin",
+   "mcap": 978124019,
+   "qvol": 16036696.6217
+  },
+  {
+   "base": "PUMP",
+   "name": "Pump.fun",
+   "mcap": 1206367517,
+   "qvol": 15984868.599246
+  },
+  {
+   "base": "UNI",
+   "name": "Uniswap",
+   "mcap": 2838519188,
+   "qvol": 15404046.1007
   }
  ]
 }
